@@ -1,6 +1,6 @@
 ![Racing Banner](./racing-banner.jpg)
 
-# Racing - Spigot Plugin 4.9.0
+# Racing - Spigot Plugin 4.10.0-SNAPSHOT
 
 Create and play race with your friends.
 

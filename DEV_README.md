@@ -1,4 +1,4 @@
-# Racing - Spigot Plugin 4.9.0
+# Racing - Spigot Plugin 4.10.0-SNAPSHOT
 
 # Race migration history
 
